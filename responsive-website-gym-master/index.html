@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="MFitness - A responsive fitness website offering expert training, personalized courses, and professional trainers. Built with HTML5, CSS3, and JavaScript."
+    />
+    <title>MFitness - Place for Your Fitness Goals</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png" />
+    <link rel="stylesheet" href="fonts/stylesheet.css" media="screen" />
+    <link rel="stylesheet" href="css/style.css" media="screen" />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="header" id="home">
+      <div class="container">
+        <nav class="header-navigation" aria-label="navigation">
+          <div class="logo"><span class="yellow">M</span>Fitness</div>
+          <img src="img/nav-icon.svg" alt="navigation icon" class="nav-icon" width="30" height="30" />
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#trainers">Trainers</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO SECTION -->
+      <section class="section-hero">
+        <div class="container hero-box">
+          <div class="hero-content margin-bottom">
+            <h1 class="heading heading--1 margin-bottom">A place for your fitness goals</h1>
+            <p class="description">
+              Achieve your health and strength goals with top-notch facilities, professional coaching, and customized plans.
+            </p>
+          </div>
+          <div class="btn-group">
+            <button class="btn btn__primary margin-right margin-bottom">Join us</button>
+            <button class="btn btn__secondary">Our services</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION ABOUT -->
+      <section class="section-about" id="about">
+        <div class="about-box container">
+          <div class="about-box__content" data-aos="fade-up">
+            <h2 class="heading heading--2">About <span class="yellow">M</span>Fitness</h2>
+            <p>
+              MFitness is more than just a gym—it's a community dedicated to helping you reach your highest potential. Whether you're new to fitness or a seasoned athlete, our state-of-the-art equipment, diverse programs, and expert trainers are here to guide you every step of the way.
+            </p>
+            <a href="#" class="link-button">Read More &rarr;</a>
+          </div>
+          <figure class="about-box__image" data-aos="fade-up">
+            <img src="img/about-img-1.jpg" alt="Training session" />
+            <img src="img/about-img-2.jpg" alt="Modern gym facilities" />
+            <img src="img/about-img-3.jpg" alt="Group fitness class" />
+          </figure>
+        </div>
+      </section>
+
+      <!-- SECTION COURSES -->
+      <section class="section-courses" id="courses">
+        <div class="container courses-box" data-aos="fade-up">
+          <header class="courses-heading">
+            <h2 class="heading heading--2 underline">Our Courses</h2>
+            <p>
+              Choose from a wide variety of fitness programs designed to meet your individual needs, from strength training to flexibility and cardio improvement.
+            </p>
+          </header>
+
+          <article class="courses-content">
+            <div class="class-card">
+              <img class="class-card__img" src="./img/courses-bodybuilding.jpg" alt="Body building" />
+              <div class="class-card__overlay">
+                <div class="text">
+                  <p>Build muscle, increase strength, and sculpt your physique under professional supervision.</p>
+                  <a href="#" class="link-button">Read More &rarr;</a>
+                </div>
+              </div>
+              <div class="class-card__title">Body Building</div>
+            </div>
+
+            <div class="class-card">
+              <img class="class-card__img" src="./img/courses-crossfit.jpg" alt="Cross fit" />
+              <div class="class-card__overlay">
+                <div class="text">
+                  <p>Boost your endurance, agility, and stamina with high-intensity CrossFit workouts.</p>
+                  <a href="#" class="link-button">Read More &rarr;</a>
+                </div>
+              </div>
+              <div class="class-card__title">Cross Fit</div>
+            </div>
+
+            <div class="class-card">
+              <img class="class-card__img" src="./img/courses-gymnastic.jpg" alt="Gymnastic training" />
+              <div class="class-card__overlay">
+                <div class="text">
+                  <p>Enhance flexibility, coordination, and body control through dynamic gymnastic routines.</p>
+                  <a href="#" class="link-button">Read More &rarr;</a>
+                </div>
+              </div>
+              <div class="class-card__title">Gymnastic</div>
+            </div>
+
+            <div class="class-card">
+              <img class="class-card__img" src="./img/courses-fitness.jpg" alt="General fitness" />
+              <div class="class-card__overlay">
+                <div class="text">
+                  <p>Personalized fitness programs to improve overall health and wellness at your pace.</p>
+                  <a href="#" class="link-button">Read More &rarr;</a>
+                </div>
+              </div>
+              <div class="class-card__title">Fitness</div>
+            </div>
+
+            <div class="class-card">
+              <img class="class-card__img" src="./img/courses-TRX.jpg" alt="TRX training" />
+              <div class="class-card__overlay">
+                <div class="text">
+                  <p>Engage in full-body strength workouts using TRX suspension training to build balance and power.</p>
+                  <a href="#" class="link-button">Read More &rarr;</a>
+                </div>
+              </div>
+              <div class="class-card__title">TRX</div>
+            </div>
+
+            <div class="class-card">
+              <img class="class-card__img" src="./img/courses-boxing.jpg" alt="Boxing" />
+              <div class="class-card__overlay">
+                <div class="text">
+                  <p>Develop your reflexes, agility, and endurance with our high-energy boxing sessions.</p>
+                  <a href="#" class="link-button">Read More &rarr;</a>
+                </div>
+              </div>
+              <div class="class-card__title">Boxing</div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION OFFER -->
+      <section class="section-offer" id="offer">
+        <div class="offer-box">
+          <div class="offer" data-aos="fade-up">
+            <h2 class="heading heading--2 margin-bottom">
+              Special Summer Offer – Save 20% on Yearly Membership!
+            </h2>
+            <p class="margin-bottom">
+              Unlock full access to all courses, equipment, and personal training sessions with our limited-time discount.
+            </p>
+            <button class="btn btn__primary">Become a member</button>
+          </div>
+          <div class="offer-img"></div>
+        </div>
+      </section>
+
+      <!-- SECTION COACHES -->
+      <section class="section-coaches" id="trainers">
+        <div class="container coaches-box" data-aos="fade-up">
+          <header class="coache-heading">
+            <h2 class="heading heading--2 underline margin-bottom">Our Fitness Coaches</h2>
+            <p>
+              Our certified trainers are dedicated to helping you reach your personal best through customized programs and expert guidance.
+            </p>
+          </header>
+
+          <article class="coache-content">
+            <div class="c-card">
+              <img src="img/coache-1.jpg" alt="Coach Mark Bertul" class="c-card__img" />
+              <div class="overlay">
+                <img src="./img/logo-whatsapp.svg" alt="whatsapp" />
+                <img src="./img/logo-facebook.svg" alt="facebook" />
+                <img src="./img/logo-instagram.svg" alt="instagram" />
+                <img src="./img/logo-twitter.svg" alt="twitter" />
+              </div>
+              <div class="c-card__content">
+                <p class="c-name">Mark Bertul</p>
+                <p class="c-title">Body Building Expert</p>
+              </div>
+            </div>
+
+            <div class="c-card">
+              <img src="img/coache-2.jpg" alt="Coach Serio Mike" class="c-card__img" />
+              <div class="overlay">
+                <img src="./img/logo-whatsapp.svg" alt="whatsapp" />
+                <img src="./img/logo-facebook.svg" alt="facebook" />
+                <img src="./img/logo-instagram.svg" alt="instagram" />
+                <img src="./img/logo-twitter.svg" alt="twitter" />
+              </div>
+              <div class="c-card__content">
+                <p class="c-name">Serio Mike</p>
+                <p class="c-title">Cardio & HIIT Coach</p>
+              </div>
+            </div>
+
+            <div class="c-card">
+              <img src="img/coache-3.jpg" alt="Coach Sven Mieke" class="c-card__img" />
+              <div class="overlay">
+                <img src="./img/logo-whatsapp.svg" alt="whatsapp" />
+                <img src="./img/logo-facebook.svg" alt="facebook" />
+                <img src="./img/logo-instagram.svg" alt="instagram" />
+                <img src="./img/logo-twitter.svg" alt="twitter" />
+              </div>
+              <div class="c-card__content">
+                <p class="c-name">Sven Mieke</p>
+                <p class="c-title">Certified Fitness Coach</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION REVIEW -->
+      <section class="section-review" id="review">
+        <div class="review-box container" data-aos="fade-up">
+          <h2 class="heading heading--2 underline margin-bottom grid-center">What People Say</h2>
+          <div class="review-card">
+            <img src="img/review-img-1.jpg" alt="Cesar Rincon" class="review-card__image" />
+            <blockquote class="review-card__content">
+              <p class="text">
+                MFitness completely changed my lifestyle. The trainers are supportive, and the atmosphere keeps me motivated!
+              </p>
+              <div class="name">Cesar Rincon</div>
+            </blockquote>
+          </div>
+
+          <div class="review-card">
+            <img src="img/review-img-2.jpg" alt="Mathilde Langevin" class="review-card__image" />
+            <blockquote class="review-card__content">
+              <p class="text">
+                Excellent gym with modern equipment and clean facilities. I love the group classes and professional trainers.
+              </p>
+              <div class="name">Mathilde Langevin</div>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION CONTACT -->
+      <section class="section-contact" id="contact">
+        <div class="contact-box">
+          <form class="form-grp" data-aos="fade-up">
+            <h2 class="heading heading--2 margin-bottom">Get in <span class="yellow">Touch</span></h2>
+            <input type="text" class="form form__input" placeholder="Name" />
+            <input type="text" class="form form__input" placeholder="Email" />
+            <input type="text" class="form form__input" placeholder="Phone" />
+            <textarea name="message" cols="5" rows="3" class="form form__input" placeholder="Message"></textarea>
+            <button class="btn btn__primary form-flex">Send &nbsp;</button>
+          </form>
+          <div id="mapid" data-aos="fade-up"></div>
+        </div>
+      </section>
+    </main>
+
+   <footer>
+  <div class="container footer-box">
+    <div class="footer-logo"><span class="yellow">M</span>Fitness</div>
+    <p class="footer-text">
+      © 2023 MFitness. All rights reserved. | Designed by Arjun
+    </p>
+  </div>
+</footer>
+
+<script src="./index.js"></script>
+</body>
+</html>
